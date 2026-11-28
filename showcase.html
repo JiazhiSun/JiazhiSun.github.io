@@ -6,7 +6,7 @@ container_class: container-xl
 coauthor_map: true
 ---
 
-{% assign cards_by_group = site.showcase | sort: "date" | reverse | where: "show", true | group_by_exp: "item", "item.group" %}
+{% assign cards_by_group = site.showcase | sort: "date" | reverse | where: "show", true | where_exp: "item", "item.group != 'Travel'" | group_by_exp: "item", "item.group" %}
 
 {% for group in cards_by_group %}
 {% assign flow_items = group.items | where: "flow_layout", true %}
@@ -31,7 +31,6 @@ coauthor_map: true
     </div>
     {% endfor %}
 </div>
-{% if group.name == nil or group.name == "" %}
-{% include widgets/coauthor_map.html %}
-{% endif %}
 {% endfor %}
+
+{% include widgets/coauthor_map.html %}
