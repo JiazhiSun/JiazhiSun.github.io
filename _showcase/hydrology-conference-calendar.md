@@ -1,6 +1,7 @@
 ---
 show: true
 width: 12
+flow_layout: true
 date: 2026-11-28 00:00:00 +0800
 group: Research Resources
 ---
