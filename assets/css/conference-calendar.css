@@ -1,0 +1,68 @@
+.conference-layout:not([hidden]) {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 1.25rem;
+}
+.conference-month-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: .5rem;
+}
+.conference-grid {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+.conference-grid th,
+.conference-grid td {
+    border: 1px solid #dee2e6;
+    padding: .25rem;
+    vertical-align: top;
+    font-size: .875rem;
+}
+.conference-grid th {
+    background: #f5f7f9;
+    text-align: center;
+}
+.conference-grid td {
+    height: 4.25rem;
+}
+.conference-grid a {
+    display: block;
+    margin-top: .2rem;
+    padding: .1rem .2rem;
+    overflow-wrap: anywhere;
+    background: #e8f1fb;
+    color: #17466c;
+    border-radius: .2rem;
+}
+.conference-grid a.is-deadline {
+    background: #fff2dc;
+    color: #754400;
+}
+.conference-agenda {
+    max-height: 27rem;
+    overflow: auto;
+    padding-right: .5rem;
+}
+.conference-agenda details {
+    border-bottom: 1px solid #dee2e6;
+    padding: .55rem 0;
+}
+.conference-agenda summary {
+    font-weight: 600;
+    cursor: pointer;
+}
+.conference-agenda ul {
+    padding-left: 1.2rem;
+    margin: .4rem 0 0;
+}
+.conference-agenda li {
+    margin-bottom: .35rem;
+}
+@media (max-width: 767.98px) {
+    .conference-layout:not([hidden]) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
