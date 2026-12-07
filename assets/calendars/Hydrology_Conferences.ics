@@ -442,4 +442,127 @@ LOCATION:France
 URL:https://simhydro.eu/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:iahs-academy27@hydrology-conferences
+DTSTAMP:20261207T012421Z
+SEQUENCE:0
+SUMMARY:IAHS Academy 2027
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270118
+LOCATION:Eastern Institute of Technology\, Ningbo\, China
+URL:https://iahs.info/News/news/iahs-academy-2027-closing-date/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iseh27@hydrology-conferences
+DTSTAMP:20261207T012421Z
+SEQUENCE:0
+SUMMARY:11th International Symposium on Environmental Hydraulics
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+LOCATION:Iowa City\, Iowa\, USA
+URL:https://iseh.conference.uiowa.edu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iseh27-early@hydrology-conferences
+DTSTAMP:20261207T012421Z
+SEQUENCE:0
+SUMMARY:[早鸟注册截止] ISEH 2027
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+URL:https://iseh.conference.uiowa.edu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alga-fate27@hydrology-conferences
+DTSTAMP:20261207T012421Z
+SEQUENCE:0
+SUMMARY:Groundwater Fate and Transport Symposium – Groundwater and Surfac
+ e Water Interaction: Science\, Risk\, Regulation and Future Use
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270226
+LOCATION:Melbourne\, Australia
+URL:https://landandgroundwater.com/events/groundwater-fate-and-transport-sy
+ mposium/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cs4water27@hydrology-conferences
+DTSTAMP:20261207T012421Z
+SEQUENCE:0
+SUMMARY:Citizen Science for Water Conference 2027
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+LOCATION:Cape Town\, South Africa
+URL:https://cs4water.net/practical-information/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cs4water27-submission@hydrology-conferences
+DTSTAMP:20261207T012421Z
+SEQUENCE:0
+SUMMARY:[投稿截止] Citizen Science for Water Conference 2027
+DTSTART:20261214T215900Z
+URL:https://cs4water.net/call-for-contributions/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cs4water27-early@hydrology-conferences
+DTSTAMP:20261207T012421Z
+SEQUENCE:0
+SUMMARY:[早鸟注册截止] Citizen Science for Water Conference 2027
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+URL:https://cs4water.net/practical-information/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:simhydro27-abstract@hydrology-conferences
+DTSTAMP:20261207T012421Z
+SEQUENCE:0
+SUMMARY:[摘要截止] SimHydro 2027
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+URL:https://simhydro.eu/?page_id=84
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:simhydro27-session@hydrology-conferences
+DTSTAMP:20261207T012421Z
+SEQUENCE:0
+SUMMARY:[专题分会提案截止] SimHydro 2027
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+URL:https://simhydro.eu/?page_id=84
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:simhydro27-paper@hydrology-conferences
+DTSTAMP:20261207T012421Z
+SEQUENCE:0
+SUMMARY:[全文截止] SimHydro 2027
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+URL:https://simhydro.eu/?page_id=84
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gsa27-proposal@hydrology-conferences
+DTSTAMP:20261207T012421Z
+SEQUENCE:0
+SUMMARY:[分会与短课提案截止] GSA Connects 2027
+DTSTART:20270212T075900Z
+URL:https://gsameetings.secure-platform.com/connects27/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egu27-early@hydrology-conferences
+DTSTAMP:20261207T012421Z
+SEQUENCE:0
+SUMMARY:[早鸟注册截止] EGU27
+DTSTART:20270308T110000Z
+URL:https://www.egu27.eu/about/deadlines_and_milestones.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
