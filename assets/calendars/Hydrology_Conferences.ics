@@ -565,4 +565,132 @@ DTSTART:20270308T110000Z
 URL:https://www.egu27.eu/about/deadlines_and_milestones.html
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:iugg27-abstract@hydrology-conferences
+DTSTAMP:20261214T014709Z
+SEQUENCE:0
+SUMMARY:[摘要截止] IUGG 2027
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+URL:https://iugg.org/wp-content/uploads/2026/10/IUGGej2611.pdf#page=2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iugg27-grant@hydrology-conferences
+DTSTAMP:20261214T014709Z
+SEQUENCE:0
+SUMMARY:[差旅资助截止] IUGG 2027
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+URL:https://iugg.org/wp-content/uploads/2026/10/IUGGej2611.pdf#page=2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iugg27-early@hydrology-conferences
+DTSTAMP:20261214T014709Z
+SEQUENCE:0
+SUMMARY:[早鸟注册截止] IUGG 2027
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+URL:https://iugg.org/wp-content/uploads/2026/10/IUGGej2611.pdf#page=2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cwra-iah27@hydrology-conferences
+DTSTAMP:20261214T014709Z
+SEQUENCE:0
+SUMMARY:CWRA-IAH 2027 National Conference
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270611
+LOCATION:Niagara Falls\, Ontario\, Canada
+URL:https://conference.cwra.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cwra-iah27-abstract@hydrology-conferences
+DTSTAMP:20261214T014709Z
+SEQUENCE:0
+SUMMARY:[报告提案截止] CWRA-IAH 2027
+DTSTART:20270130T075900Z
+URL:https://conference.cwra.org/call-for-presenters-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cwra-iah27-early@hydrology-conferences
+DTSTAMP:20261214T014709Z
+SEQUENCE:0
+SUMMARY:[早鸟注册截止] CWRA-IAH 2027
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+URL:https://conference.cwra.org/registration/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gmdsi27@hydrology-conferences
+DTSTAMP:20261214T014709Z
+SEQUENCE:0
+SUMMARY:MODFLOW\, PEST\, and All the Rest
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270807
+LOCATION:Colorado School of Mines\, Golden\, Colorado\, USA
+URL:https://gmdsi.org/blog/gmdsi_workshops-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:warms27@hydrology-conferences
+DTSTAMP:20261214T014709Z
+SEQUENCE:0
+SUMMARY:3rd International Conference Water Resources Management & Sustainab
+ ility: Solutions for Arid Regions
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+LOCATION:Al Ain\, United Arab Emirates
+URL:https://conferences.uaeu.ac.ae/warms2027/en/conference-themes.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:warms27-standard@hydrology-conferences
+DTSTAMP:20261214T014709Z
+SEQUENCE:0
+SUMMARY:[常规注册截止] WARMS 2027
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+URL:https://conferences.uaeu.ac.ae/warms2027/en/registration-form.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:riverine-heatwaves27@hydrology-conferences
+DTSTAMP:20261214T014709Z
+SEQUENCE:0
+SUMMARY:Riverine Heatwaves Workshop: Hazard\, Ecological Impact and Modelin
+ g
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270218
+LOCATION:Ascona\, Switzerland
+URL:https://iac.ethz.ch/group/hydrology-and-climate-impacts/Riverine_Heatwa
+ ves_Workshop.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ishm27@hydrology-conferences
+DTSTAMP:20261214T014709Z
+SEQUENCE:0
+SUMMARY:International Symposium on Hydrometeorology: Research\, Innovation 
+ and Applications
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+LOCATION:Buenos Aires\, Argentina
+URL:https://sites.google.com/view/prevenir-es/home/symposium2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swim27-final@hydrology-conferences
+DTSTAMP:20261214T014709Z
+SEQUENCE:0
+SUMMARY:[最终注册截止] SWIM 2027
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+URL:https://swim2027-okinawa.org/registration.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
