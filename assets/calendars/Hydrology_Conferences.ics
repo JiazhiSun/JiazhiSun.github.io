@@ -693,4 +693,175 @@ DTEND;VALUE=DATE:20270501
 URL:https://swim2027-okinawa.org/registration.html
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:apac27@hydrology-conferences
+DTSTAMP:20261221T015107Z
+SEQUENCE:0
+SUMMARY:13th International Conference on Asian and Pacific Coasts
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271023
+LOCATION:Nanjing\, China
+URL:https://apac2027china.hhu.edu.cn/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apac27-abstract@hydrology-conferences
+DTSTAMP:20261221T015107Z
+SEQUENCE:0
+SUMMARY:[摘要截止] APAC 2027
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+URL:https://apac2027china.hhu.edu.cn/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apac27-paper@hydrology-conferences
+DTSTAMP:20261221T015107Z
+SEQUENCE:0
+SUMMARY:[全文截止] APAC 2027
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+URL:https://apac2027china.hhu.edu.cn/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apac27-early@hydrology-conferences
+DTSTAMP:20261221T015107Z
+SEQUENCE:0
+SUMMARY:[早鸟注册截止] APAC 2027
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+URL:https://apac2027china.hhu.edu.cn/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apac27-registration@hydrology-conferences
+DTSTAMP:20261221T015107Z
+SEQUENCE:0
+SUMMARY:[常规注册截止] APAC 2027
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+URL:https://apac2027china.hhu.edu.cn/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sefs15@hydrology-conferences
+DTSTAMP:20261221T015107Z
+SEQUENCE:0
+SUMMARY:15th Symposium for European Freshwater Sciences
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270710
+LOCATION:Utrecht\, Netherlands
+URL:https://www.sefs15.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sefs15-abstract@hydrology-conferences
+DTSTAMP:20261221T015107Z
+SEQUENCE:0
+SUMMARY:[摘要截止] SEFS15
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+URL:https://www.sefs15.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sefs15-early@hydrology-conferences
+DTSTAMP:20261221T015107Z
+SEQUENCE:0
+SUMMARY:[早鸟注册截止] SEFS15
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+URL:https://www.sefs15.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wi-awra27@hydrology-conferences
+DTSTAMP:20261221T015107Z
+SEQUENCE:0
+SUMMARY:51st Wisconsin AWRA Annual Meeting and Conference
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270410
+LOCATION:Wisconsin Dells\, Wisconsin\, USA
+URL:https://www.wisconsinawra.org/2027-annual-meeting.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wi-awra27-abstract@hydrology-conferences
+DTSTAMP:20261221T015107Z
+SEQUENCE:0
+SUMMARY:[摘要截止] Wisconsin AWRA 2027
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+URL:https://www.wisconsinawra.org/2027-annual-meeting.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:catchment-grc27@hydrology-conferences
+DTSTAMP:20261221T015107Z
+SEQUENCE:0
+SUMMARY:Catchment Science: Interactions of Hydrology\, Biology and Geochemi
+ stry (Gordon Research Conference)
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270626
+LOCATION:Andover\, New Hampshire\, USA
+URL:https://www.grc.org/catchment-science-interactions-of-hydrology-biology
+ -and-geochemistry-conference/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:catchment-grc27-apply@hydrology-conferences
+DTSTAMP:20261221T015107Z
+SEQUENCE:0
+SUMMARY:[参会申请截止] Catchment Science GRC
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+URL:https://www.grc.org/catchment-science-interactions-of-hydrology-biology
+ -and-geochemistry-conference/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iwa-wdce27@hydrology-conferences
+DTSTAMP:20261221T015107Z
+SEQUENCE:0
+SUMMARY:IWA Water and Development Congress & Exhibition 2027
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271210
+LOCATION:Kampala\, Uganda
+URL:https://waterdevelopmentcongress.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iwa-wdce27-paper@hydrology-conferences
+DTSTAMP:20261221T015107Z
+SEQUENCE:0
+SUMMARY:[技术论文提案截止] IWA WDCE 2027
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+URL:https://waterdevelopmentcongress.org/wp-content/uploads/2026/12/WDCE-20
+ 27-Call-for-Submissions.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iwa-wdce27-workshop@hydrology-conferences
+DTSTAMP:20261221T015107Z
+SEQUENCE:0
+SUMMARY:[研讨会提案截止] IWA WDCE 2027
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+URL:https://waterdevelopmentcongress.org/wp-content/uploads/2026/12/WDCE-20
+ 27-Call-for-Submissions.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iwa-wdce27-presenter@hydrology-conferences
+DTSTAMP:20261221T015107Z
+SEQUENCE:0
+SUMMARY:[报告人注册截止] IWA WDCE 2027
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+URL:https://waterdevelopmentcongress.org/wp-content/uploads/2026/12/WDCE-20
+ 27-Call-for-Submissions.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
