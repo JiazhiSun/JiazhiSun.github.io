@@ -44,6 +44,10 @@
   # Hohai University, verified hhu.edu.cn email on Google Scholar.
   url: https://scholar.google.com/citations?user=pxrF16sAAAAJ
 
+# Source: https://doi.org/10.1016/j.advwatres.2026.105625
+"Shen, C.":
+  name: "Chengji Shen"
+
 # Source: https://api.crossref.org/works/10.1016%2Fj.advwatres.2026.105532
 "Shi, W.":
   name: "Wenlong Shi"

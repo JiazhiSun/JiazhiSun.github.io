@@ -19,6 +19,10 @@
       authors: ["Liu, Y.", "Ye, Y."]
       basis: Publication affiliation, 2026
       source: https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025WR043075
+    - institution: Hohai University
+      authors: ["Shen, C.", "Lu, C."]
+      basis: Publication affiliation, 2026
+      source: https://doi.org/10.1016/j.advwatres.2026.105625
 
 - city: Beijing
   country: China
@@ -49,3 +53,7 @@
       authors: ["Hu, Y."]
       basis: University staff page, checked 2026-10-18
       source: https://www.udel.edu/academics/colleges/ceoe/departments/gss/faculty/yao-hu/
+    - institution: University of Delaware
+      authors: ["Zhang, J."]
+      basis: Publication affiliation, 2026
+      source: https://doi.org/10.1016/j.advwatres.2026.105625
