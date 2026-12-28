@@ -143,22 +143,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gsa27@hydrology-conferences
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261228T013809Z
+SEQUENCE:1
 SUMMARY:GSA Connects 2027
 DTSTART;VALUE=DATE:20271017
 DTEND;VALUE=DATE:20271021
 LOCATION:Montréal\, Canada
-URL:https://www.geosociety.org/
+URL:https://connects.geosociety.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ismar13@hydrology-conferences
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261228T013809Z
+SEQUENCE:1
 SUMMARY:ISMAR-13
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271023
-LOCATION:India
-URL:https://recharge.iah.org/
+LOCATION:Roorkee\, India
+URL:https://inciah.org/wp-content/uploads/2026/09/E-Newsletter_June_13_01_2
+ 026-11.pdf#page=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -862,6 +865,80 @@ DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 URL:https://waterdevelopmentcongress.org/wp-content/uploads/2026/12/WDCE-20
  27-Call-for-Submissions.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rivers27@hydrology-conferences
+DTSTAMP:20261228T013809Z
+SEQUENCE:0
+SUMMARY:Joint Global Conference on Rivers in a Changing World: Connecting K
+ nowledge and Solutions Across River Basins and Flow Regimes
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270918
+LOCATION:Victoria Falls\, Zimbabwe
+URL:https://rivers.boku.ac.at/abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rivers27-abstract@hydrology-conferences
+DTSTAMP:20261228T013809Z
+SEQUENCE:0
+SUMMARY:[摘要截止] Rivers in a Changing World
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+URL:https://rivers.boku.ac.at/abstracts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iah-ireland27@hydrology-conferences
+DTSTAMP:20261228T013809Z
+SEQUENCE:0
+SUMMARY:Annual Irish Hydrogeology Conference
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270414
+LOCATION:Tullamore Court Hotel\, Tullamore\, Ireland
+URL:https://igi.ie/event/iah-irish-group-2027-annual-conference/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iah-ireland27-abstract@hydrology-conferences
+DTSTAMP:20261228T013809Z
+SEQUENCE:0
+SUMMARY:[摘要截止] Annual Irish Hydrogeology Conference
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+URL:https://igi.ie/event/iah-irish-group-2027-annual-conference/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cwemf27@hydrology-conferences
+DTSTAMP:20261228T013809Z
+SEQUENCE:0
+SUMMARY:33rd CWEMF Annual Meeting
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270318
+LOCATION:Folsom\, California\, USA
+URL:https://cwemf.org/wp/the-33rd-cwemf-annual-meeting-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cwemf27-abstract@hydrology-conferences
+DTSTAMP:20261228T013809Z
+SEQUENCE:0
+SUMMARY:[摘要截止] CWEMF Annual Meeting
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+URL:https://cwemf.org/wp/the-33rd-cwemf-annual-meeting-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gsa27-abstract@hydrology-conferences
+DTSTAMP:20261228T013809Z
+SEQUENCE:0
+SUMMARY:[摘要截止] GSA Connects 2027
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+URL:https://connects.geosociety.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
